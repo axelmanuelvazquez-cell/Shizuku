@@ -1,1 +1,1 @@
-adb shell /data/app/moe.shizuku.privileged.api-wU0FNiykSvJJH_2CMjEYYQ==/lib/arm/libshizuku.so
+adb shell /data/app/moe.shizuku.privileged.api-wU0FNiykSvJJH_2CMjEYYQ==/lib/arm/libshizuku.soshizuku/guide/setup.md
