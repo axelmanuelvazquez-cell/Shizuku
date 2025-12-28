@@ -1,1 +1,1 @@
-adb shell /data/app/moe.shizuku.privileged.api-wU0FNiykSvJJH_2CMjEYYQ==/lib/arm/libshizuku.soshizuku/guide/setup.md
+adb shell sh /storage/emulated/0/Android/data/moe.shizuku.privileged.api/start.sh
